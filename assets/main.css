@@ -279,3 +279,6 @@ footer address{font-style:normal;margin:12px 0}
 @media (max-width:900px){[style*="grid-template-columns"]{grid-template-columns:repeat(2,minmax(0,1fr)) !important}}
 @media (max-width:600px){[style*="grid-template-columns"]:not(.areas){grid-template-columns:minmax(0,1fr) !important}}
 @media (max-width:768px){table{min-width:0 !important}}
+
+/* call label contrast */
+.nav-links>li>a.btn{background:var(--green)}.nav-links>li>a.btn:hover{background:var(--green-d)}
